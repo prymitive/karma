@@ -71,7 +71,7 @@
     "terser": "5.51.4",
     "typescript": "6.0.3",
     "typescript-eslint": "8.75.0",
-    "vite": "8.4.2"
+    "vite": "8.4.4"
   },
   "scripts": {
     "start": "vite",
