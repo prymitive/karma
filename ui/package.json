@@ -25,7 +25,7 @@
     "mobx-react-lite": "5.1.4",
     "promise-retry": "2.0.1",
     "react": "19.3.1",
-    "react-day-picker": "10.0.2",
+    "react-day-picker": "10.0.3",
     "react-dom": "19.3.1",
     "react-hotkeys-hook": "5.4.0",
     "react-idle-timer": "5.7.3",
