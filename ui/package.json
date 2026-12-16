@@ -37,7 +37,7 @@
     "typeface-open-sans": "1.1.13"
   },
   "devDependencies": {
-    "@eslint-react/eslint-plugin": "5.30.8",
+    "@eslint-react/eslint-plugin": "5.30.9",
     "@eslint/js": "10.0.1",
     "@fetch-mock/jest": "0.2.20",
     "@playwright/test": "1.65.2",
@@ -56,9 +56,9 @@
     "@types/react-dom": "19.3.0",
     "@vitejs/plugin-legacy": "8.2.5",
     "@vitejs/plugin-react": "6.3.1",
-    "eslint": "10.16.0",
+    "eslint": "10.17.0",
     "eslint-config-prettier": "10.2.0",
-    "eslint-plugin-jest": "29.17.4",
+    "eslint-plugin-jest": "29.17.5",
     "eslint-plugin-react-compiler": "19.1.0-rc.2",
     "identity-obj-proxy": "3.0.0",
     "jest": "30.5.2",
